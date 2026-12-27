@@ -1,16 +1,27 @@
-# mevolve_hashtag
+# realtime_task
 
-A new Flutter project.
+A Flutter UI prototype for a personal planner, built with GetX. The project is named `mevolve_hashtag` in the source.
 
-## Getting Started
+## Features
 
-This project is a starting point for a Flutter application.
+- Bottom navigation with Insights, Past, Today, Future, and Ideas tabs
+- A Today screen that lists selected hashtags, with a quote shown when the list is empty
+- A quick-action menu that opens the hashtag screen
+- Adding hashtags and swiping left to delete them
 
-A few resources to get you started if this is your first Flutter project:
+## Structure
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+- `lib/base/controllers/hashtag_controller.dart` holds the GetX state
+- `lib/views/` contains the screens
+- `lib/extensions/` contains small UI helpers
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Packages
+
+`get`, `get_it`, `persistent_bottom_nav_bar`, `flutter_speed_dial`, `keyboard_actions`, and `intl`
+
+## Run
+
+```bash
+flutter pub get
+flutter run
+```
